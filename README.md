@@ -2,6 +2,8 @@
 
 计算机图形图像处理 · 上机作业
 
+> 代码仓库：https://github.com/BeDeadlock/liminal-backrooms
+
 用 C++17 + OpenGL 3.3 Core 手工搭建的第一人称"后室"（The Backrooms）场景。
 场景的**几何、材质、字形全部在运行时由代码生成**，仓库里不存在任何模型、贴图、音频文件；
 磁盘上唯一的资源是 `shaders/` 目录下的 GLSL 源码（`.vert` / `.frag`）。
