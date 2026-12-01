@@ -1,0 +1,20 @@
+# 编译产物
+build/
+out/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.ppm
+.tmp*
+
+# 运行时按 F12 存的临时截图（文档用的截图在 docs/screenshots 里）
+/screenshots/
+
+# IDE
+.vs/
+.vscode/
+*.user
+
+# 保留随仓库分发的预编译库
+!third_party/glfw/lib/glfw3.lib
